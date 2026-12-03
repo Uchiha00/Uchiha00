@@ -1,4 +1,4 @@
-# Hi, I'm Uchiha00 👋
+# Hi, I'm MorAn👋
 
 **Python & AI Automation Developer** — building practical, reliable automation tools with FastAPI, LLMs, SQLite, and clean web interfaces.
 
